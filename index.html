@@ -64,7 +64,7 @@ img{max-width:100%;display:block}
 .col4{grid-template-columns:repeat(4,1fr);grid-auto-rows:150px}
 .col4 img{height:100%;transition:transform .5s}.col4 img:hover{transform:scale(1.06) rotate(-1deg);position:relative;z-index:2}
 .sec[data-t="Behind the drone"]{padding:1.5vh 6vw;gap:6px}.sec[data-t="Behind the drone"]>div:first-child h2{margin-bottom:.3em}.sec[data-t="Behind the drone"]>div:first-child p{margin:.3em 0}.sec[data-t="Behind the drone"] .col4{display:flex;flex-direction:column;width:100%;max-width:1140px;margin-inline:auto;gap:12px}.sec[data-t="Behind the drone"] .field-row{display:grid;gap:12px}.sec[data-t="Behind the drone"] .field-row.foto{grid-template-columns:repeat(3,minmax(0,1fr))}.sec[data-t="Behind the drone"] .field-row.foto-drone{grid-template-columns:repeat(5,minmax(0,1fr))}.sec[data-t="Behind the drone"] .field-row img{width:100%;height:auto;object-fit:cover}.sec[data-t="Behind the drone"] .field-row img.landscape{aspect-ratio:4/3}.sec[data-t="Behind the drone"] .field-row img.portrait{aspect-ratio:4/5}
-.sec[data-t="Cetak Sawah Rakyat"]{padding:6vh 6vw;gap:20px}.sec[data-t="Cetak Sawah Rakyat"]>div:first-of-type{gap:3vw!important}.sec[data-t="Cetak Sawah Rakyat"]>div:first-of-type>img{height:220px!important;object-position:center}.sec[data-t="Cetak Sawah Rakyat"]>.flow{margin-top:1vh!important;gap:14px}.sec[data-t="Cetak Sawah Rakyat"]>.flow .g{padding:18px}.sec[data-t="Cetak Sawah Rakyat"]>.g:last-child{margin-top:8px!important;padding:14px 18px!important}
+.sec[data-t="Cetak Sawah Rakyat"]{padding:3vh 6vw;gap:20px}.sec[data-t="Cetak Sawah Rakyat"]>div:first-of-type{gap:3vw!important}.sec[data-t="Cetak Sawah Rakyat"]>div:first-of-type>img{height:220px!important;object-position:center}.sec[data-t="Cetak Sawah Rakyat"]>.flow{margin-top:1vh!important;gap:14px}.sec[data-t="Cetak Sawah Rakyat"]>.flow .g{padding:18px}.sec[data-t="Cetak Sawah Rakyat"]>.g:last-child{margin-top:8px!important;padding:14px 18px!important}
 .fl{animation:fl 6s ease-in-out infinite;animation-delay:calc(var(--d)*-1.1s)}
 @keyframes fl{50%{transform:translateY(-12px)}}
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;perspective:1100px}
@@ -105,6 +105,20 @@ a.ct:hover,a:focus-visible{color:var(--y);outline:none}
 body.nui #ui,body.nui #dots{opacity:0;pointer-events:none}
 #lb{position:fixed;inset:0;z-index:20;background:rgba(3,8,24,.92);display:none;place-items:center;cursor:zoom-out}#lb.on{display:grid}#lb img{max-height:90vh;max-width:92vw;border-radius:10px}
 #pg{position:fixed;z-index:10;left:0;top:0;height:3px;background:var(--y);width:0}
+.topbar{position:fixed;z-index:12;top:0;left:0;width:100%;padding:10px 6vw;background:var(--ui);border-bottom:1px solid var(--ln);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.topbar-inner{max-width:1500px;margin:auto;display:flex;align-items:center;gap:22px}
+.brand{flex:none;color:var(--t);font-weight:800;text-decoration:none;letter-spacing:-.03em}
+.topnav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.8vw,26px);margin-left:auto}
+.topnav a{white-space:nowrap;color:var(--m);text-decoration:none;font-size:.84rem;font-weight:700;transition:color .2s}
+.topnav a:hover,.topnav a:focus-visible{color:var(--y)}
+.top-actions{display:flex;align-items:center;gap:10px}
+.languages{display:flex;gap:3px;padding:3px;border:1px solid var(--ln);border-radius:99px}
+.languages button{border:0;border-radius:99px;padding:5px 8px;background:transparent;color:var(--m);font:700 .72rem "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.languages button[aria-pressed="true"]{background:var(--y);color:var(--bg)}
+.top-talk{white-space:nowrap;border-radius:99px;padding:8px 14px;background:var(--y);color:var(--bg);font-size:.82rem;font-weight:700;text-decoration:none}
+html{scroll-padding-top:64px}
+@media(max-width:860px){.topbar{padding:8px 5vw}.topbar-inner{gap:8px 14px;flex-wrap:wrap}.topnav{order:3;flex-basis:100%;justify-content:flex-start;gap:22px;overflow-x:auto;padding:2px 0 5px;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}.top-actions{margin-left:auto}.top-talk{padding:7px 12px}html{scroll-padding-top:96px}}
+@media(max-width:500px){.topnav{flex-wrap:wrap;gap:8px 16px;overflow:visible;padding:2px 0}.topbar-inner{gap:7px 10px}html{scroll-padding-top:120px}}
 @media(max-width:860px){.sec{flex-direction:column;padding:12vh 5vw;align-items:stretch}.sec[data-t="Where I mapped"]{padding:3vh 5vw;gap:10px}.sec[data-t="Where I mapped"] #geo{aspect-ratio:3.4}.sec[data-t="Where I mapped"] .tl{grid-template-columns:repeat(2,minmax(0,1fr))}.sec[data-t="Teaching"]{padding:4vh 5vw}.sec[data-t="Awards"]{padding:3vh 5vw;gap:8px}.sec[data-t="Awards"] h2{font-size:1.8rem}.sec[data-t="Awards"]>div:first-of-type{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important}.sec[data-t="Awards"]>div:first-of-type>.col,.sec[data-t="Awards"]>div:first-of-type>.lst{min-width:0!important}.sec[data-t="Awards"]>div:first-of-type>.lst{grid-column:1/-1}.sec[data-t="Awards"] .col.g{padding:8px}.sec[data-t="Awards"] .col.g h3{font-size:1rem}.sec[data-t="Awards"] .col.g p{font-size:.72rem;line-height:1.25;margin:.3em 0}.sec[data-t="Awards"] .col.g .grid{gap:7px}.sec[data-t="Awards"] .col.g .grid img{height:65px!important}.sec[data-t="Awards"] .lst li{font-size:.78rem;line-height:1.3;padding:5px 0}.sec[data-t="Awards"] .lst small{font-size:.68rem}.flow{grid-template-columns:1fr 1fr}.flow .g:after{display:none}.col4{grid-template-columns:1fr 1fr}#dots{display:none}.cf figure{width:84vw;margin-left:-42vw}}
 @media(max-width:500px) and (max-height:700px){.sec[data-t="Awards"]{padding:1vh 4vw;gap:4px}.sec[data-t="Awards"] h2{font-size:1.5rem}.sec[data-t="Awards"] .col.g{padding:6px}.sec[data-t="Awards"] .col.g .grid img{height:50px!important}.sec[data-t="Awards"] .lst li{padding:3px 0}}
 @media(max-width:500px) and (max-height:700px){.sec[data-t="Where I mapped"]{padding:1.5vh 4vw;gap:6px}.sec[data-t="Where I mapped"] h2{font-size:1.6rem}.sec[data-t="Where I mapped"] .sub{font-size:.78rem}.sec[data-t="Where I mapped"] #geo{aspect-ratio:6}.sec[data-t="Where I mapped"] .tl{gap:6px}.sec[data-t="Where I mapped"] .tl .g{padding:6px 8px}.sec[data-t="Where I mapped"] .tl h3{font-size:.9rem}.sec[data-t="Where I mapped"] .tl small{font-size:.65rem}.sec[data-t="Where I mapped"] .tl p{font-size:.64rem;line-height:1.15}}
@@ -115,6 +129,16 @@ body.nui #ui,body.nui #dots{opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style></head><body>
 <canvas id="bg"></canvas><div id="pg"></div><div id="dots"></div>
+<header class="topbar"><div class="topbar-inner">
+ <a class="brand" href="#home">Siti Yuri Nurazijah</a>
+ <nav class="topnav" aria-label="Main navigation">
+  <a href="#home">Home</a><a href="#academic">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+ </nav>
+ <div class="top-actions">
+  <div class="languages" aria-label="Choose language"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="id" aria-pressed="false">IN</button></div>
+  <a class="top-talk" href="mailto:sitiyuri2002@gmail.com?subject=Let%27s%20talk%20about%20a%20project">Let’s talk</a>
+ </div>
+</div></header>
 <div id="ui"><span id="th"></span><button id="pl">▶ Auto-play</button><button class="o" id="pv">‹</button><button class="o" id="nx">›</button><button class="o" id="hd" title="Hide controls (H)">Hide UI</button></div>
 <div id="lb"><img alt=""></div>
 
@@ -272,16 +296,77 @@ const PAL=[
 let TH=PAL[0],ti=0;
 function setTheme(i){ti=(i+PAL.length)%PAL.length;TH=PAL[ti];const r=document.documentElement.style;['bg','bgr','y','yr','v','vr','t','tr','m','gl','ui','bar','g1','g2'].forEach(k=>r.setProperty('--'+k,TH[k]));r.colorScheme=TH.dark?'dark':'light';[...$('#th').children].forEach((b,j)=>b.classList.toggle('on',j==ti));window.th3&&th3(TH)}
 PAL.forEach((P,i)=>{const b=document.createElement('button');b.className='sw';b.title=P.n;b.style.background='linear-gradient(135deg,'+P.y+' 50%,'+P.v+' 50%)';b.onclick=()=>setTheme(i);$('#th').appendChild(b)});setTheme(0);
+const idCopy={
+'Home':'Beranda','Education':'Kuliah','Skills':'Keahlian','Projects':'Proyek','Certificates':'Sertifikat','Contact':'Kontak',"Let's talk":'Ayo berdiskusi',
+'Hello, my name is':'Halo, nama saya','Geospatial & GIS Engineer | Drone Mapping':'Insinyur Geospasial & GIS | Pemetaan Drone','mapping projects':'proyek pemetaan','talks & trainings':'seminar & pelatihan','provinces':'provinsi',
+'My academic journey':'Perjalanan akademik saya','I studied Agricultural and Biosystems Engineering at':'Saya menempuh Teknik Pertanian dan Biosistem di',"for my bachelor's, and now I'm continuing to my master's. Along the way, drones, sensors and GIS became my favourite ways to understand farmland.":"untuk gelar sarjana, dan kini melanjutkan studi magister. Drone, sensor, dan GIS menjadi cara favorit saya untuk memahami lahan pertanian.",
+'Bachelor | 2021 - 2025':'Sarjana | 2021 - 2025','GPA. Thesis: Sawah Digital, a web GIS for monitoring rice health. Capstone: Smasera, IoT seedling rack with YOLO. PIMNAS 36 finalist with a PKM-PM project.':'IPK. Tugas akhir: Sawah Digital, web GIS untuk memantau kesehatan padi. Capstone: Smasera, rak bibit IoT dengan YOLO. Finalis PIMNAS 36 melalui proyek PKM-PM.',
+'Master | 2025 - 2026 (expected)':'Magister | 2025 - 2026 (perkiraan)','GPA. Thesis: machine learning to predict rice yield from multispectral drone images.':'IPK. Tugas akhir: machine learning untuk memprediksi hasil panen padi dari citra multispektral drone.',
+'Where I’ve mapped':'Lokasi pemetaan saya','Drone and mapping roles at CrestPent/P4W IPB, with Kementan RI and KLH RI':'Peran drone dan pemetaan di CrestPent/P4W IPB bersama Kementan RI dan KLH RI',
+'SID refinement, CSR. UAV flights, orthomosaic and DEM processing, and plan evaluation.':'Penyempurnaan SID, CSR. Penerbangan UAV, pemrosesan ortomosaik dan DEM, serta evaluasi rencana.',
+'SID CSR. UAV acquisition, orthomosaic, DEM, contour and slope maps, CPCL data and land ownership.':'SID CSR. Akuisisi UAV, ortomosaik, DEM, peta kontur dan kemiringan, data CPCL, serta kepemilikan lahan.',
+'SID CSR in Lebak. UAV acquisition, orthomosaic, elevation data and thematic maps.':'SID CSR di Lebak. Akuisisi UAV, ortom mosaik, data elevasi, dan peta tematik.',
+'SID CSR. Terrain analysis, geodatabase management and spatial data quality control.':'SID CSR. Analisis medan, pengelolaan geodatabase, dan kendali mutu data spasial.',
+'Peatland inventory. UAV and RTK GNSS surveys, DTM construction and DDEG model execution.':'Inventarisasi gambut. Survei UAV dan RTK GNSS, pembuatan DTM, dan penerapan model DDEG.',
+'Construction supervision of the Sorong and SW Papua SID results.':'Pengawasan konstruksi hasil SID Sorong dan Papua Barat Daya.',
+'New rice fields start with good maps. I worked on SID in Sorong, Southwest Papua and Banten, and on SID refinement in Merauke. I then joined the construction supervision for the Sorong and Southwest Papua results.':'Pembukaan sawah baru berawal dari peta yang akurat. Saya mengerjakan SID di Sorong, Papua Barat Daya, dan Banten, serta penyempurnaan SID di Merauke. Saya juga terlibat dalam pengawasan konstruksi hasil SID Sorong dan Papua Barat Daya.',
+'Ha SID refinement. UAV flights, orthomosaic and DEM, technical input to improve the plan.':'Ha penyempurnaan SID. Penerbangan UAV, ortomosaik dan DEM, serta masukan teknis untuk menyempurnakan rencana.',
+'Ha SID CSR. Orthomosaic, DEM, contour and slope maps, CPCL digitising.':'Ha SID CSR. Ortomosaik, DEM, peta kontur dan kemiringan, serta digitalisasi CPCL.',
+'Terrain analysis, map production, geodatabase management and data quality control.':'Analisis medan, pembuatan peta, pengelolaan geodatabase, dan kendali mutu data.',
+'Ha SID CSR. UAV acquisition, orthomosaic, elevation data and thematic map layouts.':'Ha SID CSR. Akuisisi UAV, ortomosaik, data elevasi, dan tata letak peta tematik.',
+'Construction supervision of both SID results':'Pengawasan konstruksi kedua hasil SID','GIS Operator, Nov - Dec 2026. Recapped LC, LL and OL progress across all packages and helped prepare the supervision reports, remotely from Bogor.':'Operator GIS, Nov - Des 2026. Merekap progres LC, LL, dan OL di seluruh paket serta membantu menyiapkan laporan pengawasan dari Bogor.',
+'What I make':'Karya saya','Maps, drone outputs and a web GIS':'Peta, hasil pemetaan drone, dan web GIS','Topographic map':'Peta topografi','Slope map':'Peta kemiringan','Land ownership map':'Peta kepemilikan lahan','Orthomosaic':'Ortomosaik','Contour':'Kontur','Slope analysis':'Analisis kemiringan',
+'Peatland Inventory, Aceh':'Inventarisasi Gambut, Aceh','DTM accuracy at KHG scale':'Akurasi DTM skala KHG','KHG-scale DTM.':'DTM skala KHG.','Scripts that merge drone elevation data with other geospatial datasets for DTM interpolation.':'Skrip untuk menggabungkan data elevasi drone dengan data geospasial lain guna interpolasi DTM.',
+'DDEG model.':'Model DDEG.','Soil, hydrology, carbon and vegetation data combined to run the Peatland Ecosystem Carrying Capacity model.':'Data tanah, hidrologi, karbon, dan vegetasi digabungkan untuk menjalankan model Daya Dukung Ekosistem Gambut.',
+'Field work with KLH RI.':'Kerja lapangan bersama KLH RI.','UAV and RTK GNSS surveys, then orthomosaics, DEMs, DTMs and contour maps.':'Survei UAV dan RTK GNSS, dilanjutkan dengan pembuatan ortom mosaik, DEM, DTM, dan peta kontur.',
+'Behind the drone':'Di balik drone','UAV flights and RTK GNSS surveys, from peatland in Aceh to rice fields in Papua.':'Penerbangan UAV dan survei RTK GNSS, dari lahan gambut di Aceh hingga sawah di Papua.',
+'A working web GIS, from my thesis and from projects beyond it':'Web GIS yang digunakan dalam penelitian dan berbagai proyek saya','Drone multispectral images on an interactive map':'Citra multispektral drone pada peta interaktif','Dashboards and charts for field condition and yield':'Dasbor dan grafik kondisi lapangan serta hasil panen','Productivity prediction':'Prediksi produktivitas',
+'Teaching & sharing':'Mengajar & berbagi','I teach people how to fly a drone and turn the photos into a real map. I have joined the school every year since 2024, organised by DPMA IPB: preflight checks, flight planning, Agisoft Metashape processing, the finished orthomosaic, then layout in QGIS.':'Saya mengajarkan cara menerbangkan drone dan mengolah fotonya menjadi peta. Sejak 2024, saya rutin mengikuti sekolah yang diselenggarakan DPMA IPB: pemeriksaan sebelum terbang, perencanaan penerbangan, pemrosesan dengan Agisoft Metashape, pembuatan ortom mosaik, hingga tata letak di QGIS.',
+'Drone Mapping School, speaker & instructor':'Drone Mapping School, pembicara & instruktur','Drone Mapping School, committee & trainer':'Drone Mapping School, panitia & pelatih','CEO School Ekspedisi Patriot, speaker':'CEO School Ekspedisi Patriot, pembicara','students taught as a Physics Lab Assistant at IPB':'mahasiswa yang diajar sebagai Asisten Praktikum Fisika di IPB','lab modules where I graded practicum reports':'modul praktikum yang laporan praktikumnya saya nilai','UTBK participants in my Ajak Belajar classes':'peserta UTBK di kelas Ajak Belajar saya','KIPK scholarship students I mentored':'mahasiswa penerima beasiswa KIPK yang saya bimbing',
+'My toolbox':'Perangkat kerja saya','The drone, GIS and web tools I use day to day':'Perangkat drone, GIS, dan web yang saya gunakan sehari-hari',
+'Awards & certificates':'Penghargaan & sertifikat','3rd Best Team, Capstone 2025':'Tim Terbaik ke-3, Capstone 2025','A smart seedling rack with IoT monitoring and YOLO-based seedling detection.':'Rak bibit pintar dengan pemantauan IoT dan deteksi bibit berbasis YOLO.','Finalist, National Student Scientific Week':'Finalis Pekan Ilmiah Mahasiswa Nasional','Team leader and presenter of our PKM-PM project, funded by the Ministry of Education.':'Ketua tim dan presenter proyek PKM-PM yang didanai Kementerian Pendidikan.',
+'Remote Pilot Certificate (sUAS)':'Sertifikat Pilot Jarak Jauh (sUAS)','Ministry of Transportation RI':'Kementerian Perhubungan RI','Small UAS Remote Pilot Training (renewal)':'Pelatihan Pilot Jarak Jauh UAS Kecil (perpanjangan)','Static GNSS & RTK Processing and QC Bootcamp':'Bootcamp Pemrosesan dan Kendali Mutu GNSS Statis & RTK','Palm Oil Tree Counting with YOLO Orthophoto':'Penghitungan Pohon Kelapa Sawit dengan Ortomosaik YOLO','Finalist, PIMNAS 36 (team leader)':'Finalis PIMNAS 36 (ketua tim)','National Student Scientific Week':'Pekan Ilmiah Mahasiswa Nasional','PKM-PM funding recipient':'Penerima pendanaan PKM-PM','National Student Creativity Program':'Program Kreativitas Mahasiswa Nasional',
+'Beyond the lab':'Di luar laboratorium','Social programs, donations and a maggot waste-recycling training (2023)':'Program sosial, donasi, dan pelatihan daur ulang sampah dengan maggot (2023)','Treasurer for 100+ committee members (2023)':'Bendahara untuk 100+ anggota panitia (2023)','Mentor for 20 students (2022)':'Mentor bagi 20 mahasiswa (2022)','Mentor for 500+ UTBK participants (2022)':'Mentor bagi 500+ peserta UTBK (2022)','Career mentor for high school students (2021-2022)':'Mentor karier bagi siswa SMA (2021-2022)',
+'Let’s map something together.':'Mari petakan sesuatu bersama.','Hide UI':'Sembunyikan UI','▶ Auto-play':'▶ Putar otomatis','⏸ Pause':'⏸ Jeda'
+};
+const sectionTitles={'Hello':'Beranda','Academic':'Akademik','Where I mapped':'Lokasi pemetaan','Cetak Sawah Rakyat':'Cetak Sawah Rakyat','What I make':'Karya saya','Peatland Aceh':'Gambut Aceh','Behind the drone':'Di balik drone','Sawah Digital':'Sawah Digital','Teaching':'Mengajar','Toolbox':'Keahlian','Awards':'Penghargaan','Beyond the lab':'Di luar laboratorium','Contact':'Kontak'};
+const originalText=new WeakMap(),englishTitle=document.title;
+function setLanguage(language){
+ const isId=language==='id',walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ document.documentElement.lang=isId?'id':'en';
+ let node;
+ while(node=walker.nextNode()){
+  if(node.parentElement.closest('script,style'))continue;
+  if(!originalText.has(node))originalText.set(node,node.nodeValue);
+  const source=originalText.get(node),key=source.trim().replace(/[’‘]/g,"'").replace(/[–—]/g,'-');
+  node.nodeValue=isId?source.replace(source.trim(),idCopy[key]||key):source;
+ }
+ document.title=isId?'Portofolio GIS & Pemetaan Drone | Siti Yuri Nurazijah':englishTitle;
+ $('.topnav').setAttribute('aria-label',isId?'Navigasi utama':'Main navigation');
+ $('.languages').setAttribute('aria-label',isId?'Pilih bahasa':'Choose language');
+ $$('[data-language]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.language===language)));
+ $$('.topnav a').forEach(link=>{const key=link.textContent.trim();if(isId)link.textContent=idCopy[key]||key;else link.textContent=Object.keys(idCopy).find(k=>idCopy[k]===key)||key});
+ $$('.top-talk').forEach(link=>link.textContent=isId?'Ayo berdiskusi':'Let’s talk');
+ $$('#tabs button').forEach(button=>{const label=button.dataset.en;button.textContent=isId?(idCopy[label]||label):label});
+ $$('#dots a').forEach(link=>link.title=isId?(sectionTitles[link.dataset.section]||link.dataset.section):link.dataset.section);
+ $('#pl').textContent=auto?(isId?'⏸ Jeda':'⏸ Pause'):(isId?'▶ Putar otomatis':'▶ Auto-play');
+ $('#hd').textContent=isId?'Sembunyikan UI':'Hide UI';$('#hd').title=isId?'Sembunyikan kontrol (H)':'Hide controls (H)';
+ typeTagline();
+}
+$$('[data-language]').forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.language)));
 /* hero text */
 $('#nm').innerHTML='Siti Yuri Nurazijah'.split(' ').map((w,k)=>'<span>'+[...w].map((c,i)=>'<i style="--i:'+(i+k*5)+'">'+c+'</i>').join('')+'</span>').join('');
-(function(){const s='I turn drone images into maps people can use.',e=$('#ty');let i=0;setTimeout(function f(){e.textContent=s.slice(0,++i);if(i<s.length)setTimeout(f,38)},1400)})();
+const taglines={en:'I turn drone images into maps people can use.',id:'Saya mengubah citra drone menjadi peta yang bermanfaat.'};
+let taglineTimer;
+function typeTagline(){clearTimeout(taglineTimer);const s=taglines[document.documentElement.lang==='id'?'id':'en'],e=$('#ty');let i=0;e.textContent='';(function f(){e.textContent=s.slice(0,++i);if(i<s.length)taglineTimer=setTimeout(f,38)})()}
+setTimeout(typeTagline,1400);
 /* counters + reveal (replays on re-entry, handy for recording) */
 function cnt(el){const n=+el.dataset.n,d=+el.dataset.d||0,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1700),e=1-Math.pow(1-k,3);el.textContent=(n*e).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});if(k<1)requestAnimationFrame(f)})(t0)}
 const io=new IntersectionObserver(es=>es.forEach(x=>{const e=x.target;if(x.isIntersecting){e.classList.add('in');$$('[data-n]').filter(n=>e.contains(n)||e===n).forEach(cnt)}else e.classList.remove('in')}),{threshold:.15});
 $$('.rv').forEach(e=>io.observe(e));$$('.chips .chip span[data-n]').forEach(cnt);
 let sawahViewedAll=false,resetSawahCycle=()=>{};
 (function(){const im=$$('.sdi'),vp=$('.vp'),tb=$('#tabs');let k=0,an,tm,vis=false;const seen=im.map(()=>false);
-im.forEach((e,i)=>{const b=document.createElement('button');b.textContent=e.dataset.l;b.onclick=()=>show(i);tb.appendChild(b)});
+im.forEach((e,i)=>{const b=document.createElement('button');b.textContent=e.dataset.l;b.dataset.en=e.dataset.l;b.onclick=()=>show(i);tb.appendChild(b)});
 function markSeen(i){if(vis){seen[i]=true;sawahViewedAll=seen.every(Boolean)}}
 resetSawahCycle=()=>{seen.fill(false);sawahViewedAll=false};
 function show(i){clearTimeout(tm);an&&an.cancel();k=i;im.forEach((e,j)=>e.style.display=j==i?'block':'none');[...tb.children].forEach((b,j)=>b.classList.toggle('on',j==i));$('#bu').textContent=im[i].dataset.u;
@@ -318,9 +403,12 @@ $('.sec[data-t="Cetak Sawah Rakyat"] .ph').src='assets/cetak-sawah-team.jpg';
 const lb=$('#lb');document.addEventListener('click',e=>{if(e.target.matches('img.ph,.shots img,.cf figure.c img')){lb.querySelector('img').src=e.target.src;lb.classList.add('on')}else if(lb.contains(e.target))lb.classList.remove('on')});
 /* sections nav */
 const secs=$$('.sec');let cur=0,auto=null;const dots=$('#dots');
-secs.forEach((s,i)=>{const a=document.createElement('a');a.href='#';a.title=s.dataset.t;a.onclick=e=>{e.preventDefault();go(i)};dots.appendChild(a)});
+const sectionIds={'Hello':'home','Academic':'academic','Cetak Sawah Rakyat':'projects','Toolbox':'skills','Awards':'certificates','Contact':'contact'};
+secs.forEach(s=>{if(sectionIds[s.dataset.t])s.id=sectionIds[s.dataset.t]});
+secs.forEach((s,i)=>{const a=document.createElement('a');a.href='#';a.title=s.dataset.t;a.dataset.section=s.dataset.t;a.onclick=e=>{e.preventDefault();go(i)};dots.appendChild(a)});
 function go(i){const next=(i+secs.length)%secs.length;if(next!==cur&&secs[next].dataset.t==='Sawah Digital')resetSawahCycle();cur=next;secs[cur].scrollIntoView({behavior:'smooth'})}
 const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){cur=secs.indexOf(x.target);[...dots.children].forEach((d,i)=>d.classList.toggle('on',i==cur))}}),{threshold:.55});secs.forEach(s=>so.observe(s));
+setLanguage('en');
 $('#nx').onclick=()=>go(cur+1);$('#pv').onclick=()=>go(cur-1);
 function advanceAuto(){if(!auto)return;if(secs[cur].dataset.t==='Sawah Digital'&&!sawahViewedAll){auto=setTimeout(advanceAuto,500);return}go(cur+1);auto=setTimeout(advanceAuto,8000)}
 $('#pl').onclick=()=>{if(auto){clearTimeout(auto);auto=null;$('#pl').textContent='▶ Auto-play'}else{$('#pl').textContent='⏸ Pause';go(cur+1);auto=setTimeout(advanceAuto,8000)}};
