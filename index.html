@@ -90,11 +90,10 @@ img{max-width:100%;display:block}
 /* misc */
 .lst{list-style:none;padding:0;margin:1rem 0 0}.lst li{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid var(--ln);color:var(--t)}.lst b{min-width:4.6rem}.lst small{display:block;color:var(--m)}
 section[data-t="Sawah Digital"]{align-items:flex-start;padding-top:12vh}
-.sawah-sites{display:grid;grid-template-columns:1fr;gap:8px;margin:.8rem 0 1rem}
-.sawah-site{display:flex;min-width:0;flex-direction:column;padding:8px 12px;border:1px solid var(--ln);border-radius:12px;background:var(--gl);color:var(--y);font-size:.84rem;font-weight:700;text-decoration:none;overflow-wrap:anywhere;transition:background .2s,transform .2s}
-.sawah-site small{color:var(--m);font-size:.75rem;font-weight:500}
+.sawah-sites{display:flex;flex-wrap:wrap;gap:8px;margin:.8rem 0 1rem}
+.sawah-site{display:inline-flex;max-width:100%;flex-direction:column;padding:7px 13px;border:1px solid var(--y);border-radius:999px;background:var(--gl);color:var(--y);font-size:.8rem;font-weight:700;line-height:1.2;text-decoration:none;overflow-wrap:anywhere;transition:background .2s,transform .2s}
+.sawah-site small{color:var(--m);font-size:.7rem;font-weight:500}
 .sawah-site:hover,.sawah-site:focus-visible{background:rgba(var(--yr),.1);transform:translateY(-2px);outline:2px solid var(--y);outline-offset:2px}
-@media(min-width:1400px){.sawah-sites{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .sec[data-t="Awards"]{padding:4vh 6vw;gap:12px}.sec[data-t="Awards"]>h2{margin-bottom:0}.sec[data-t="Awards"] .col.g .grid img{height:clamp(100px,10vw,130px)!important}
 .mq{display:flex;gap:14px;width:max-content;animation:mq 40s linear infinite}.mq img{height:200px;width:auto;border-radius:12px}
 @keyframes mq{to{transform:translateX(-50%)}}
